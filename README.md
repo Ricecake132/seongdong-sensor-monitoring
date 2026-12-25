@@ -1,6 +1,8 @@
 # Seongdong Urban Sensor Monitoring
 ### 도시 센서 이상 탐지 및 경보 최적화 · 성동구 관제 데이터 분석
 
+**교내 피지컬 AI 교육 | Physical AI · Data Detective Hackathon**
+
 성동구 도시 센서 76대의 일주일치 관측 데이터를 기반으로, 과도하게 발생하는 습도 경보를 분석하고 **장비 이상·환경 변화·수집 시스템 이상**을 구분하는 경보 체계를 설계한 교육용 데이터 분석 프로젝트입니다.
 
 [분석 결과 JSON](results/summary.json) · [데이터 탐정 해커톤 교본](https://ahnchiyoon87.github.io/notion-git-github/24-guide#s1)
@@ -10,6 +12,14 @@
 | 센서 수 | 분석 기간 | 기존 경보 | 개선안 경보 | 감소율 |
 | :---: | :---: | :---: | :---: | :---: |
 | **76대** | **168시간** | **1,636건** | **27건** | **98.35%** |
+
+### 시간별 습도 추세와 경보 발생 현황
+
+![Seongdong-gu sensor humidity, hourly alarm volume and reporting coverage](assets/Seongdong_Sensor_Humidity_2026-11-30_to_12-06.png)
+
+*Figure 1. 센서별 상대습도와 시간별 중앙값, 25–75백분위, 90% 경보 기준선, 경보 건수 및 수집 센서 수를 함께 나타낸 관측 기반 그래프입니다.*
+
+12월 1일 19시에는 기록 센서가 1대로 감소했고, 12월 3일과 12월 5~6일에 습도 경보가 집중됐습니다. 습도 100% 고정 센서는 보라색 선으로 표시했으며, 결측 시간은 보간하지 않았습니다. 동시 습도 상승 원인은 데이터만으로 확정할 수 없습니다.
 
 ## 01 · Problem & objective
 
