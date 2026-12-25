@@ -1,0 +1,30 @@
+rule,sensor,field,detail
+R2_blank,OC3CL200018,평균 조도,longest_blank_slots=54
+R2_blank,OC3CL200216,평균 조도,longest_blank_slots=97
+R4_temperature,OC3CL200256,평균 기온,longest_slots=87; max_delta=14.6
+R1_constant,OC3DL220021,평균 상대습도,fixed=100
+R3_coverage,OC3DL220021,,recorded=96/168
+R1_constant,V02Q1940156,평균 조도,fixed=0
+R1_constant,V02Q1940263,평균 조도,fixed=0
+R1_constant,V02Q1940460,평균 조도,fixed=0
+R1_constant,V02Q1940491,평균 조도,fixed=0
+R1_constant,V02Q1940501,평균 조도,fixed=0
+R2_blank,V02Q1940502,평균 기온,longest_blank_slots=90
+R2_blank,V02Q1940502,평균 상대습도,longest_blank_slots=90
+R1_constant,V02Q1940526,평균 조도,fixed=0
+R3_coverage,V02Q1940530,,recorded=143/168
+R1_constant,V02Q1940587,평균 소음,fixed=35
+R3_coverage,V02Q1940607,,recorded=23/168
+R3_coverage,V02Q1940616,,recorded=120/168
+R1_constant,V02Q1940623,평균 조도,fixed=0
+R1_constant,V02Q1940628,평균 조도,fixed=0
+R1_constant,V02Q1940642,평균 조도,fixed=0
+R1_constant,V02Q1940735,평균 조도,fixed=0
+R3_coverage,V02Q1940738,,recorded=22/168
+R1_constant,V02Q1940743,평균 조도,fixed=0
+R1_constant,V02Q1940786,평균 조도,fixed=0
+R1_constant,V02Q1940842,평균 조도,fixed=0
+R2_blank,V02Q1941015,평균 기온,longest_blank_slots=66
+R2_blank,V02Q1941015,평균 상대습도,longest_blank_slots=66
+R1_constant,V02Q1941015,평균 조도,fixed=0
+R5_network,,,2026-12-01 19:00: 1/73 sensors

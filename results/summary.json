@@ -1,0 +1,62 @@
+{
+  "raw_rows": 12738,
+  "parse_failures": 0,
+  "outside_period": 476,
+  "included_rows": 12262,
+  "start": "2026-11-30",
+  "days": 7,
+  "expected_hours": 168,
+  "sensors": 76,
+  "valid_humidity_records": 11818,
+  "original_humidity_alarms": 1636,
+  "rule_counts": {
+    "R1_constant": 16,
+    "R2_blank": 6,
+    "R3_coverage": 5,
+    "R4_temperature": 1,
+    "R5_network": 1
+  },
+  "rule_alarm_total": 29,
+  "suspect_sensors": 24,
+  "network_alerts": 1,
+  "merged_alerts": 25,
+  "all_blank_sensor_fields": 12,
+  "all_blank_sensors": 10,
+  "typical_reporting_sensors": 73.0,
+  "environment_episodes": [
+    {
+      "start": "2026-12-03 04:00",
+      "end": "2026-12-03 09:00",
+      "hourly_slots": 6
+    },
+    {
+      "start": "2026-12-05 13:00",
+      "end": "2026-12-06 06:00",
+      "hourly_slots": 18
+    }
+  ],
+  "proposed_alerts": 27,
+  "proposed_reduction_percent": 98.35,
+  "threshold_sensitivity": [
+    {
+      "threshold_percent": 80,
+      "alarm_count": 2811
+    },
+    {
+      "threshold_percent": 85,
+      "alarm_count": 2107
+    },
+    {
+      "threshold_percent": 90,
+      "alarm_count": 1636
+    },
+    {
+      "threshold_percent": 95,
+      "alarm_count": 607
+    },
+    {
+      "threshold_percent": 100,
+      "alarm_count": 105
+    }
+  ]
+}

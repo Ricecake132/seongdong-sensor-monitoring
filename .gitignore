@@ -1,0 +1,6 @@
+# Local input and regenerated analysis artifacts
+data/
+.venv/
+__pycache__/
+*.py[cod]
+results/daily_humidity_heatmap.png
