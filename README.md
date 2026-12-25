@@ -3,7 +3,7 @@
 
 성동구 도시 센서 76대의 일주일치 관측 데이터를 기반으로, 과도하게 발생하는 습도 경보를 분석하고 **장비 이상·환경 변화·수집 시스템 이상**을 구분하는 경보 체계를 설계한 교육용 데이터 분석 프로젝트입니다.
 
-[Notion 주간 보고서](https://app.notion.com/p/4419a80a88a181589f9ee5ded567f4e1) · [분석 결과 JSON](results/summary.json) · [데이터 탐정 해커톤 교본](https://ahnchiyoon87.github.io/notion-git-github/24-guide#s1)
+[분석 결과 JSON](results/summary.json) · [데이터 탐정 해커톤 교본](https://ahnchiyoon87.github.io/notion-git-github/24-guide#s1)
 
 > **Project scope** — 수업에서 제공된 데이터와 이상 감지 규칙을 활용한 AI 보조 실습입니다. 재현 가능한 분석 코드, 독립 검증, 임계값 민감도 비교를 후속으로 추가했습니다.
 
@@ -179,4 +179,4 @@ python -m unittest discover -s tests -v
 - 향후 여러 주의 관측 기록과 점검 결과를 확보해 임계값 및 경보 정책을 검증할 수 있습니다.
 
 **Source:** 수업 제공 CSV / [24일 해커톤 · 데이터 탐정](https://ahnchiyoon87.github.io/notion-git-github/24-guide#s1).  
-**Weekly report:** [성동구 센서 관제 주간 보고서 (Notion)](https://app.notion.com/p/4419a80a88a181589f9ee5ded567f4e1) — 링크 열람 권한이 필요할 수 있습니다.
+**Weekly report:** 내부 문서 링크는 공개용 README에서 제외했습니다.
